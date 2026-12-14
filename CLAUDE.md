@@ -13,11 +13,10 @@ Niet in de repo vastgelegd. De doorverwijzing wijst naar https://taalhulp-fr.ver
 - `README.md` en `LICENSE`
 
 ## Techniek
-Eén statische HTML-pagina met een meta-refresh en een klein inline script, lettertype Mulish via Google Fonts. Geen build, geen pakketten.
+Eén statische HTML-pagina met een meta-refresh en een klein inline script, lettertype Mulish zelf gehost (fonts/, sinds 14-12-2026). Geen build, geen pakketten.
 
 ## Externe diensten en namen van omgevingsvariabelen
 - TaalHulp op Vercel (doel van de doorverwijzing)
-- Google Fonts (Mulish)
 - Omgevingsvariabelen: geen
 
 ## Hoe het live gaat
